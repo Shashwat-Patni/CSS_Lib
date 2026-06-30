@@ -1,0 +1,28 @@
+# Python venv
+bin/
+lib/
+lib64/
+share/
+include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Test audio artifacts
+test_tx.wav
+
+# Android build artifacts
+CSS_Android/.gradle/
+CSS_Android/.idea/
+CSS_Android/app/.cxx/
+CSS_Android/app/build/
+CSS_Android/build/
+CSS_Android/local.properties
+*.apk
+*.aab
+*.so
+*.o
